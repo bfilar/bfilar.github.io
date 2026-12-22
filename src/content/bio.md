@@ -5,7 +5,7 @@ shortBio: "Head of AI at Sublime Security. Research on agentic systems, LLM eval
 institution: "Sublime Security"
 ---
 
-My name is Bobby Filar, and I am the Head of AI at [Sublime Security](https://sublime.security/). I lead a team that develops machine learning-based detection tools and the agentic systems that power our platform.
+My name is Bobby Filar, and I am the Head of AI at [Sublime Security](https://sublime.security/). I lead a team that develops machine learning-based detection tools and the agentic systems that power our platform. I also stood up [Sublime Labs](https://sublime.security/topic/sublime-labs/), our applied AI research lab.
 
 Much of my work addresses three primary challenges that intensify when AI operates in real-world, adversarial environments: comprehensive evaluation, robust architectural security, and evidence-based transition from supervised to autonomous deployment.
 

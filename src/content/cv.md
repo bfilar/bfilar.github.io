@@ -7,6 +7,7 @@ experience:
     institution: "Sublime Security"
     period: "2022 — present"
     description:
+      - "Stood up Sublime Labs, Sublime's applied AI research lab pairing AI researchers with detection experts; launched BITE Hard, a benchmark of 424 hard-to-call emails on which 11 frontier models were tested, and published follow-ups measuring harness and fine-tuning uplift."
       - "Designed and co-developed ADÉ (Autonomous Detection Engineer), a specialized coding agent that writes detections through a knowledge base, tool use, and specialized sub-agents."
       - "Co-authored an agent evaluation framework for LLM-generated security rules with hold-out human baselines; introduced metrics for detection accuracy (unique-TP precision), brittleness → robustness, and cost-to-pass syntactic validation."
       - "Built MQLBench, a 30k-example natural-language-to-security-DSL benchmark with a four-metric evaluation framework (validity, field-overlap, LLM-judge, execution-grounded behavioral scoring) and a public six-model leaderboard."
@@ -48,6 +49,9 @@ patents:
   - title: "Systems and methods of anomalous pattern discovery and mitigation"
     number: "US20220100857A1"
     year: "2022"
+  - title: "Systems and methods for autonomous generation, assessment, and deployment of threat detection instructions in a threat detection and response service"
+    number: "US20260303660A1"
+    year: "2026"
 education:
   - degree: "Graduate Studies"
     institution: "University of Pittsburgh"
@@ -59,6 +63,8 @@ education:
 
 ## Selected publications
 
+- **Bertiger, Bell, Filar — Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security.** *arXiv preprint, 2026.* [arXiv:2612.08363](https://arxiv.org/abs/2612.08363)
+- **Luthra, Jain, Arya, Filar, Bertiger — Evaluating Agentic Learning Harness Capabilities Without Labels via the Scaling Hypothesis.** *CAMLIS 2025.* [arXiv:2608.13608](https://arxiv.org/abs/2608.13608)
 - **Bertiger, Filar, et al. — Evaluating LLM-Generated Detection Rules in Cybersecurity.** *CAMLIS 2025.* [arXiv:2509.16749](https://arxiv.org/abs/2509.16749)
 - **Brundage, et al. — The Malicious Use of Artificial Intelligence: Forecasting, Prevention, and Mitigation.** *arXiv preprint, 2018* (co-authored with FHI, OpenAI, CSER, EFF, CNAS). [arXiv:1802.07228](https://arxiv.org/abs/1802.07228)
 - **Anderson, Kharkar, Filar, et al. — Learning to Evade Static PE Machine Learning Malware Models via Reinforcement Learning.** *arXiv preprint, 2018.* [arXiv:1801.08917](https://arxiv.org/abs/1801.08917)
