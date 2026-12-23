@@ -5,7 +5,16 @@ shortBio: "Head of AI at Sublime Security. Research on agentic systems, LLM eval
 institution: "Sublime Security"
 ---
 
-My name is Bobby Filar, and I am the Head of AI at [Sublime Security](https://sublime.security/). I lead a team that develops machine learning-based detection tools and the agentic systems that power our platform. I also stood up [Sublime Labs](https://sublime.security/topic/sublime-labs/), our applied AI research lab.
+**Head of AI at [Sublime Security](https://sublime.security/). I build and evaluate AI agents that have to work against adversaries.**
+
+I lead the team behind Sublime's detection models and its production agents, ASA and ADÉ, and I stood up [Sublime Labs](https://sublime.security/topic/sublime-labs/), our applied AI research lab. Before Sublime, I led security ML at Elastic and Endgame (acquired by Elastic).
+
+<div class="stat-row">
+<div class="stat"><span class="stat-num">71% → 94%</span><span class="stat-label">Same model, inside our harness (<a href="https://sublime.security/blog/measuring-harness-uplift-on-bite-hard/">BITE Hard</a>)</span></div>
+<div class="stat"><span class="stat-num">ICML 2024</span><span class="stat-label">Cites my RL tool, <a href="/projects/malware-rl">malware_rl</a></span></div>
+<div class="stat"><span class="stat-num">16× faster</span><span class="stat-label">~70% cheaper: our ASA agent in production</span></div>
+<div class="stat"><span class="stat-num">3× team</span><span class="stat-label">Elastic security ML, in 18 months</span></div>
+</div>
 
 Much of my work addresses three primary challenges that intensify when AI operates in real-world, adversarial environments: comprehensive evaluation, robust architectural security, and evidence-based transition from supervised to autonomous deployment.
 
