@@ -707,50 +707,6 @@ a:hover,
     margin: 2rem 0;
 }
 
-/* Headline stat cards (home page) */
-.prose .stat-row {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.75rem;
-    margin: 1.5rem 0 2rem;
-}
-
-.prose .stat {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 0.5rem;
-    padding: 0.9rem 1rem;
-}
-
-.prose .stat-num {
-    display: block;
-    font-size: 1.35rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-    white-space: nowrap;
-    color: var(--accent);
-}
-
-.prose .stat-label {
-    display: block;
-    margin-top: 0.35rem;
-    font-size: 0.85rem;
-    line-height: 1.35;
-    color: var(--text-muted);
-}
-
-.prose .stat-label a {
-    font-weight: 500;
-    color: inherit;
-}
-
-@media (max-width: 640px) {
-    .prose .stat-row {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
 
 /* ===========================================
    SHARED COMPONENTS
